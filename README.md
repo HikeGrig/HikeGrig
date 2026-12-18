@@ -6,6 +6,7 @@ Full-stack developer in Yerevan, 6+ years. I build payment flows, dashboards and
 - **Most recent:** Pusk (fintech, remote): Laravel, Vue 3, React, payment logic on queues and Redis
 - **Before:** bank gateways and payment systems at Golden SB Tech Group; the iTender tender platform (about 179k tenders, ~2M lots) at Global Solution
 - **On the side:** I run a small team of Claude Code agents on my own server: [ai-dev-team](https://github.com/HikeGrig/ai-dev-team)
+- **Also for hire:** I set up Claude Code and AI agents in other teams' repos: skills, MCP tools, cron jobs, Telegram reports. How mine runs: [case study](https://hikegrig.github.io/ai-agent-setup/) · [packages on Contra](https://contra.com/s/RQWvgBWM-claude-code-and-ai-agent-setup-for-your-teams-repos)
 
 **Stack:** PHP 8 · Laravel · React · Next.js · Vue 3 · Nuxt · Inertia · TypeScript · Tailwind · MySQL · PostgreSQL · Redis · Docker · Linux / NGINX
 
